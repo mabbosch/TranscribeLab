@@ -1,0 +1,37 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Versiones anteriores
+app_backup.py
+app_azul.py
+app_verde.py
+app_antes_preferencias.py
+transcribir.py
+
+# Configuración local
+config.json
+.env
+
+# Grabaciones y transcripciones privadas
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.mp3
+*.wav
+*.m4a
+*.srt
+Transcripciones/
+
+# Modelos descargados
+models/
+.cache/
+
+# Transcripciones de texto
+*.txt
+!requirements.txt
