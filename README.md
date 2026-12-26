@@ -228,6 +228,12 @@ Durante la ejecución se observó el aprovechamiento de los cuatro hilos de proc
 
 Los valores corresponden a una captura puntual durante una transcripción y no representan un benchmark completo.
 
+### Validación con archivos de larga duración
+
+Se ha completado satisfactoriamente la transcripción de una grabación
+de vídeo de una clase, validando el funcionamiento de la aplicación
+en un escenario de uso real.
+
 ## Privacidad y seguridad
 
 TranscribeLab ha sido diseñado siguiendo un enfoque de procesamiento local.
@@ -239,4 +245,9 @@ TranscribeLab ha sido diseñado siguiendo un enfoque de procesamiento local.
 - Las preferencias se almacenan localmente.
 - Se evita la sobrescritura accidental de transcripciones anteriores.
 
-La instalación y la primera descarga de cada modelo requieren conexión a Internet. Una vez disponibles los modelos y las dependencias, la transcripción puede realizar
+La instalación y la primera descarga de cada modelo requieren conexión a Internet. Una vez disponibles los modelos y las dependencias, la transcripción puede realizarse sin conexión.
+
+## Licencia
+
+TranscribeLab es un proyecto de código abierto distribuido bajo
+la licencia MIT. Consulta el archivo [LICENSE](LICENSE) para más información.
